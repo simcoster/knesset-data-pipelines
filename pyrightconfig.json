@@ -1,0 +1,14 @@
+{
+  "venvPath": "airflow",
+  "venv": ".venv",
+  "pythonVersion": "3.8",
+  "executionEnvironments": [
+    {
+      "root": "airflow",
+      "extraPaths": ["airflow"]
+    },
+    {
+      "root": "."
+    }
+  ]
+}
